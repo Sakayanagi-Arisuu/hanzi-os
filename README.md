@@ -2,6 +2,10 @@
 
 **Ứng dụng tự học tiếng Trung dành cho người Việt — từ làm quen chữ Hán đến HSK4.**
 
+![HANZI.OS](public/welcome-jade-gate-v2.png)
+
+> **Lưu ý:** Dự án hiện chạy local/demo; kho mã nguồn tập trung vào trải nghiệm học tập, giao diện tu luyện và cấu trúc 11 khu học (217 bài học HSK 0–4).
+
 HANZI.OS kết hợp bài học, ôn tập ngắt quãng, luyện nghe nói, luyện viết và đọc hiểu trong một giao diện mang phong cách tu luyện. Ứng dụng chạy trên trình duyệt, ưu tiên lưu tiến độ trên thiết bị và hỗ trợ cài dưới dạng PWA.
 
 ## Chức năng
