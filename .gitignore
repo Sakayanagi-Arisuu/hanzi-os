@@ -1,6 +1,9 @@
 node_modules/
 dist/
 .agents/
+AGENTS.md
+.oracle-test-results/
+.reader-test-results/
 tmp/
 .deploy/
 config/cloudflare-release.local.json
